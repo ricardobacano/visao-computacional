@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+nova_execucao/
+data_local/
+cache_download/
+*.tar.gz
+*.npy
+*.part
+*.tmp
+*.zip
+**/last.pt

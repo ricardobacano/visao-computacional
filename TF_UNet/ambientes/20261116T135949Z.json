@@ -1,0 +1,14 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "class_mapping": {
+    "0": "animal",
+    "1": "fundo",
+    "2": "contorno"
+  },
+  "note": "Resultados dependem de hardware/versões; retomada garantida em limites de época, não de minibatch."
+}

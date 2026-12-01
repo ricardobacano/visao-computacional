@@ -1,0 +1,46 @@
+{
+  "iou_animal": 0.7657970462616237,
+  "dice_animal": 0.8673670033403847,
+  "miou": 0.6935492330388916,
+  "pixel_accuracy": 0.87443797417446,
+  "iou_por_classe": {
+    "animal": 0.7657970462616237,
+    "fundo": 0.8689100422032233,
+    "contorno": 0.44594061065182744
+  },
+  "confusion_matrix": [
+    [
+      15798802,
+      1000377,
+      1229386
+    ],
+    [
+      1178300,
+      32444723,
+      1075861
+    ],
+    [
+      1423669,
+      1640304,
+      4321474
+    ]
+  ],
+  "experiment": "B_com_aumento",
+  "best_epoch": 47,
+  "test_images": 3669,
+  "evaluation_seconds": 5.1541642989999445,
+  "config": {
+    "size": 128,
+    "base": 16,
+    "batch": 32,
+    "seed": 42,
+    "epochs": 50,
+    "patience": 8,
+    "lr": 0.001,
+    "augment": true,
+    "name": "B_com_aumento",
+    "fingerprint": "8b5c8fc1c8a02e997cf8a5b34a5331747f54a2cdc79556750f9641cfc09c3443",
+    "version": "unet-oxford-v1",
+    "code_sha256": "44f628fc01e243727104a55ae81f1cb34a2275a9beb50260dc71a334a5b92dfc"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "experimentos": [
+    {
+      "experimento": "A_sem_aumento",
+      "epocas_executadas": 31,
+      "melhor_epoca": 23,
+      "iou_animal": 0.7405137322495249,
+      "dice_animal": 0.8509139784751354,
+      "miou": 0.6681201940856384,
+      "pixel_accuracy": 0.860620589631882,
+      "iou_fundo": 0.8542395529947948,
+      "iou_contorno": 0.4096072970125958,
+      "tempo_epocas_sem_checkpoint_s": 137.6188652479999
+    },
+    {
+      "experimento": "B_com_aumento",
+      "epocas_executadas": 50,
+      "melhor_epoca": 47,
+      "iou_animal": 0.7657970462616237,
+      "dice_animal": 0.8673670033403847,
+      "miou": 0.6935492330388916,
+      "pixel_accuracy": 0.87443797417446,
+      "iou_fundo": 0.8689100422032233,
+      "iou_contorno": 0.44594061065182744,
+      "tempo_epocas_sem_checkpoint_s": 357.1366569020005
+    }
+  ],
+  "ganho_iou_animal_pp": 2.5283314012098823,
+  "b_melhor_por_imagem": 2333,
+  "fontes": "resultados_unet.zip; anotações oficiais auditadas após o treinamento",
+  "mascaras_sem_animal": {
+    "train": [
+      {
+        "id": "Egyptian_Mau_162",
+        "labels": {
+          "2": 7990272
+        }
+      },
+      {
+        "id": "Egyptian_Mau_165",
+        "labels": {
+          "2": 4915200
+        }
+      },
+      {
+        "id": "Egyptian_Mau_196",
+        "labels": {
+          "2": 4914916
+        }
+      },
+      {
+        "id": "leonberger_18",
+        "labels": {
+          "2": 131500
+        }
+      },
+      {
+        "id": "miniature_pinscher_14",
+        "labels": {
+          "2": 187500
+        }
+      },
+      {
+        "id": "saint_bernard_108",
+        "labels": {
+          "2": 166500
+        }
+      },
+      {
+        "id": "saint_bernard_15",
+        "labels": {
+          "2": 187500
+        }
+      }
+    ],
+    "val": [],
+    "test": [
+      {
+        "id": "Egyptian_Mau_20",
+        "labels": {
+          "2": 3110400
+        }
+      },
+      {
+        "id": "japanese_chin_199",
+        "labels": {
+          "2": 187500
+        }
+      },
+      {
+        "id": "keeshond_7",
+        "labels": {
+          "2": 166500
+        }
+      },
+      {
+        "id": "Persian_259",
+        "labels": {
+          "2": 165910
+        }
+      },
+      {
+        "id": "saint_bernard_60",
+        "labels": {
+          "2": 187500
+        }
+      },
+      {
+        "id": "saint_bernard_78",
+        "labels": {
+          "2": 187500
+        }
+      },
+      {
+        "id": "wheaten_terrier_195",
+        "labels": {
+          "2": 165000
+        }
+      }
+    ]
+  }
+}

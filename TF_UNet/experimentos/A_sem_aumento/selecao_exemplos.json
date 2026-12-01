@@ -1,0 +1,13 @@
+{
+  "rule": "mínimo, mediana superior e máximo de IoU animal; desempate por ID",
+  "ranked_ids": [
+    "Egyptian_Mau_20",
+    "newfoundland_3",
+    "samoyed_22"
+  ],
+  "fixed_ids": [
+    "Abyssinian_201",
+    "Abyssinian_202",
+    "Abyssinian_204"
+  ]
+}

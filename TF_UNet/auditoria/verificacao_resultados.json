@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "code_sha256": "44f628fc01e243727104a55ae81f1cb34a2275a9beb50260dc71a334a5b92dfc",
+  "notebook_code_sha256": "44f628fc01e243727104a55ae81f1cb34a2275a9beb50260dc71a334a5b92dfc",
+  "notebook_cells": 24,
+  "notebook_execution_counts": 0,
+  "notebook_outputs": 0,
+  "data_counts": {
+    "train": 2944,
+    "val": 736,
+    "test": 3669
+  },
+  "pixel_duplicates": 0,
+  "experiments": [
+    {
+      "name": "A_sem_aumento",
+      "epochs": 31,
+      "best_epoch": 23,
+      "metrics": {
+        "iou_animal": 0.7405137322495249,
+        "dice_animal": 0.8509139784751354,
+        "miou": 0.6681201940856384,
+        "pixel_accuracy": 0.860620589631882,
+        "iou_por_classe": {
+          "animal": 0.7405137322495249,
+          "fundo": 0.8542395529947948,
+          "contorno": 0.4096072970125958
+        }
+      },
+      "val_miou_epoch23": 0.6633734117705875
+    },
+    {
+      "name": "B_com_aumento",
+      "epochs": 50,
+      "best_epoch": 47,
+      "metrics": {
+        "iou_animal": 0.7657970462616237,
+        "dice_animal": 0.8673670033403847,
+        "miou": 0.6935492330388916,
+        "pixel_accuracy": 0.87443797417446,
+        "iou_por_classe": {
+          "animal": 0.7657970462616237,
+          "fundo": 0.8689100422032233,
+          "contorno": 0.44594061065182744
+        }
+      },
+      "val_miou_epoch23": 0.6716353062979071
+    }
+  ],
+  "per_image_comparisons": {
+    "b_higher": 2333,
+    "equal": 8,
+    "b_lower": 1328
+  },
+  "iou_animal_gain_pp": 2.5283314012098823,
+  "limitations": [
+    "Inspeção do notebook distribuído, sem saídas da sessão do Colab.",
+    "Não houve novo treinamento ou inferência com os checkpoints nesta auditoria.",
+    "Consistência dos registros não prova integridade de toda a sessão remota."
+  ]
+}

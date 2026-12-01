@@ -1,0 +1,9 @@
+# Dependências diretas. No Colab, preserve o PyTorch com GPU já instalado.
+# O ambiente original completo está em codigo/requirements_ambiente.txt.
+torch>=2.3
+numpy
+pillow
+matplotlib
+scikit-learn
+tqdm
+pandas
